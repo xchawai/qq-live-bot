@@ -1,1 +1,3 @@
 qqbot-agent-sdk==1.2.2
+httpx==0.29.0
+alibabacloud-live20161101==3.0.2

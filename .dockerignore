@@ -2,7 +2,17 @@
 .env.*
 data/
 *.db
+*.db-*
+*.sqlite*
+ws_sessions.json
+ws_sessions.tmp
+*.pem
+*.key
+*.log
 __pycache__/
 *.pyc
 .venv/
+venv/
+.pytest_cache/
 .git/
+tests/

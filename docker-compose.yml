@@ -1,0 +1,24 @@
+services:
+  qq-live-bot:
+    container_name: qq-live-bot
+    image: qq-live-bot:latest
+    build: .
+    env_file:
+      - .env
+    environment:
+      DATA_DIR: /app/data
+      DB_PATH: /app/data/live.db
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped
+    init: true
+    stop_grace_period: 25s
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"

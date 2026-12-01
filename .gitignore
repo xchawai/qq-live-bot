@@ -8,13 +8,20 @@ data/
 *.db
 *.sqlite
 *.sqlite3
+*.db-*
+*.sqlite-*
+*.sqlite3-*
 ws_sessions.json
+ws_sessions.tmp
+*.pem
+*.key
 
 # Python
 __pycache__/
 *.py[cod]
 .venv/
 venv/
+.pytest_cache/
 
 # Logs
 *.log
